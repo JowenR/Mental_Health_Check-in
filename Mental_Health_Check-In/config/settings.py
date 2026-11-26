@@ -151,3 +151,5 @@ LOGOUT_REDIRECT_URL = "login"
 AUTHENTICATION_BACKENDS = [
     "apps.accounts.backends.EmailOrUsernameBackend",
 ]
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
